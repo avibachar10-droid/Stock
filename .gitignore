@@ -1,0 +1,30 @@
+# Generated outputs
+build/
+data/
+reports/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Media & documents
+*.mp4
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+*.html
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.code-workspace
